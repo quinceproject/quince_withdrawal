@@ -141,6 +141,9 @@ All endpoints need an OAuth2 client of the PrestaShop Admin API with the
 | `POST` | `/quince-withdrawal/statements/{id}/reject` | write |
 | `PATCH` | `/quince-withdrawal/statements/{id}/settlement` | write |
 
+The statuses, the fields, recording a statement sent outside the shop and the events
+are described in [API.md](API.md).
+
 ## Known limitations
 
 - A statement covers the whole order. Withdrawing from part of an order is not
