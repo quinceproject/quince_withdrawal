@@ -45,7 +45,13 @@ final class PdfGenerator
 
         require_once __DIR__ . '/../../libs/autoload.php';
 
-        $filename = 'withdrawal-' . preg_replace('/[^0-9a-zA-Z]+/', '-', (string) $statement['reference']) . '.pdf';
+        // Losowa część w nazwie: numery oświadczeń idą po kolei, a katalog leży
+        // w `var/`, który chroni tylko konfiguracja serwera (OpenLiteSpeed pomija
+        // `Deny` z `.htaccess`). Bez niej kolejne PDF-y z danymi klientów dałoby
+        // się pobrać, podstawiając numery. Nazwę z bazy (`pdf_filename`) czyta
+        // panel i mail, więc wcześniejsze pliki dalej się znajdują.
+        $filename = 'withdrawal-' . self::readableName((string) $statement['reference'])
+            . '-' . bin2hex(random_bytes(16)) . '.pdf';
 
         try {
             $pdf = new \Mpdf\Mpdf([
@@ -74,6 +80,15 @@ final class PdfGenerator
     public static function directory(): string
     {
         return _PS_ROOT_DIR_ . '/var/quince_withdrawal/';
+    }
+
+    /**
+     * Numer oświadczenia w postaci do nazwy pliku (`ODST/2026/000001` daje
+     * `ODST-2026-000001`). Także nazwa, pod którą panel oddaje PDF do pobrania.
+     */
+    public static function readableName(string $reference): string
+    {
+        return (string) preg_replace('/[^0-9a-zA-Z]+/', '-', $reference);
     }
 
     /** @param array<string,mixed> $statement */

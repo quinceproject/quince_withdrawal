@@ -160,7 +160,7 @@ class StatementController extends WithdrawalController
             return $this->redirectToRoute('quince_withdrawal_statements');
         }
 
-        $path = PdfGenerator::directory() . $filename;
+        $path = PdfGenerator::directory() . basename((string) $filename);
 
         if (!is_file($path)) {
             $this->addFlash('error', $this->trans('That statement does not exist.', self::DOMAIN));
@@ -168,8 +168,12 @@ class StatementController extends WithdrawalController
             return $this->redirectToRoute('quince_withdrawal_statement', ['id' => $id]);
         }
 
+        // Do pobrania czytelna nazwa z numeru, bez losowej części z dysku.
         $response = new BinaryFileResponse($path);
-        $response->setContentDisposition(ResponseHeaderBag::DISPOSITION_ATTACHMENT, (string) $filename);
+        $response->setContentDisposition(
+            ResponseHeaderBag::DISPOSITION_ATTACHMENT,
+            'withdrawal-' . PdfGenerator::readableName((string) $statement['reference']) . '.pdf'
+        );
 
         return $response;
     }

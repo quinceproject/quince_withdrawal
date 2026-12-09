@@ -4,6 +4,19 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.9] - 2026-12-09
+
+### Security
+
+- **Statement PDF file names are no longer guessable**: each name gets 32 random
+  characters after the statement number. Before, the names went in sequence
+  (`withdrawal-ODST-2026-000001.pdf`, `…000002.pdf`) and the files sit in `var/`, which
+  only the server configuration protects (OpenLiteSpeed ignores `Deny` in `.htaccess`).
+  Without that protection anyone could download the statements, with the customer's
+  name, address and order, by changing the number. The update renames the files saved
+  before, also those left without a statement. The admin download keeps the readable
+  name. The update script is `upgrade-0.2.9.php`, so this release must be 0.2.9.
+
 ## [0.2.8] - 2026-11-27
 
 ### Added
