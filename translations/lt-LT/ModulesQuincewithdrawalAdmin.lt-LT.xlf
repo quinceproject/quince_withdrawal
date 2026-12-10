@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lt-LT" datatype="plaintext" original="ModulesQuincewithdrawalAdmin">
+    <body>
+
+      <trans-unit id="quince.withdrawal.name">
+        <source>Quince Withdrawal</source>
+        <target>Quince: sutarties atsisakymas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.desc">
+        <source>The right of withdrawal from a distance contract: an online statement form, an acknowledgement on a durable medium, and the deadlines and exceptions the law sets for it.</source>
+        <target>Teisė atsisakyti nuotolinės sutarties: internetinė pareiškimo forma, gavimo patvirtinimas patvariojoje laikmenoje, taip pat įstatymo nustatyti terminai ir išimtys.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.uninstall">
+        <source>Uninstalling deletes every withdrawal statement on record. Export them first if you need to keep a copy.</source>
+        <target>Pašalinus modulį ištrinami visi įrašyti sutarties atsisakymo pareiškimai. Jei reikia išsaugoti kopiją, pirmiausia juos eksportuokite.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Neteisingas saugos raktas, bandykite dar kartą.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.saved">
+        <source>Settings saved.</source>
+        <target>Nustatymai išsaugoti.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.not-found">
+        <source>That statement does not exist.</source>
+        <target>Tokio pareiškimo nėra.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.confirmed-msg">
+        <source>Statement confirmed.</source>
+        <target>Pareiškimas patvirtintas.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.rejected-msg">
+        <source>Statement rejected.</source>
+        <target>Pareiškimas atmestas.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.reject-reason-required">
+        <source>A reason for rejection is required.</source>
+        <target>Nurodykite atmetimo priežastį.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.status-submitted">
+        <source>Waiting for confirmation</source>
+        <target>Laukia patvirtinimo</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.status-acknowledged">
+        <source>Confirmed, waiting for the goods</source>
+        <target>Patvirtinta, laukiama prekių grąžinimo</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.status-accepted-slip">
+        <source>Accepted, issue credit slip</source>
+        <target>Priimta, išrašykite kredito kvitą</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.status-accepted">
+        <source>Accepted, refund pending</source>
+        <target>Priimta, laukiama pinigų grąžinimo</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.status-rejected">
+        <source>Rejected</source>
+        <target>Atmesta</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.right">
+        <source>Right of withdrawal</source>
+        <target>Teisė atsisakyti sutarties</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.open">
+        <source>Open</source>
+        <target>Atidaryti</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.settings.intro">
+        <source>A customer can withdraw from a distance contract within the term below, with no reason required. The exception for a given product is set on the product page, under "Right of withdrawal".</source>
+        <target>Klientas gali atsisakyti nuotolinės sutarties per toliau nurodytą terminą, nenurodydamas priežasties. Išimtis konkrečiam produktui nustatoma produkto puslapyje, lauke „Teisė atsisakyti sutarties“.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.save">
+        <source>Save changes</source>
+        <target>Išsaugoti pakeitimus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.who">
+        <source>Who the right applies to</source>
+        <target>Kam taikoma ši teisė</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.who-desc">
+        <source>The right of withdrawal belongs to a consumer, not to a business buying for its own trade.</source>
+        <target>Teisė atsisakyti sutarties priklauso vartotojui, o ne įmonei, perkančiai savo verslo reikmėms.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode">
+        <source>Telling a consumer from a business</source>
+        <target>Kaip atskirti vartotoją nuo verslo kliento</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode-all">
+        <source>Treat every order as a consumer order</source>
+        <target>Kiekvieną užsakymą laikyti vartotojo užsakymu</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode-company">
+        <source>An order with a company name on the invoice address is a business order</source>
+        <target>Užsakymas, kurio sąskaitos adrese nurodytas įmonės pavadinimas, yra verslo kliento užsakymas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode-group">
+        <source>An order placed by a chosen customer group is a business order</source>
+        <target>Pasirinktos klientų grupės pateiktas užsakymas yra verslo kliento užsakymas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode-hint">
+        <source>When your shop sells only to consumers, the first option is the simplest and the safest.</source>
+        <target>Kai Jūsų parduotuvė parduoda tik vartotojams, pirmoji parinktis yra paprasčiausia ir saugiausia.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.group">
+        <source>Business customer group</source>
+        <target>Verslo klientų grupė</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.choose-group">
+        <source>Choose a group</source>
+        <target>Pasirinkite grupę</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.start">
+        <source>When the deadline starts</source>
+        <target>Kada pradedamas skaičiuoti terminas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.start-desc">
+        <source>Goods, services and digital content each start the clock at a different moment. Pick the order status your shop uses for each.</source>
+        <target>Prekėms, paslaugoms ir skaitmeniniam turiniui terminas pradedamas skaičiuoti skirtingu metu. Kiekvienam atvejui pasirinkite užsakymo būseną, kurią naudoja Jūsų parduotuvė.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.goods-status">
+        <source>Goods: status that means "delivered"</source>
+        <target>Prekės: būsena, reiškianti „pristatyta“</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.choose-status">
+        <source>Choose a status</source>
+        <target>Pasirinkite būseną</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.goods-hint">
+        <source>The deadline for a physical product starts the day the customer receives it, not the day it is paid for.</source>
+        <target>Fizinio produkto terminas pradedamas skaičiuoti nuo dienos, kai klientas jį gauna, o ne nuo apmokėjimo dienos.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.service-status">
+        <source>Service and digital content: status that means "contract concluded"</source>
+        <target>Paslaugos ir skaitmeninis turinys: būsena, reiškianti „sutartis sudaryta“</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.service-hint">
+        <source>For a service there is no delivery to wait for, so the deadline starts once the order is placed. This is usually the status your shop uses for payment accepted.</source>
+        <target>Paslaugos atveju nėra pristatymo, kurio reikėtų laukti, todėl terminas pradedamas skaičiuoti pateikus užsakymą. Paprastai tai būsena, kurią Jūsų parduotuvė naudoja priimtam mokėjimui.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.digital-status">
+        <source>Digital content: status that means "delivered"</source>
+        <target>Skaitmeninis turinys: būsena, reiškianti „pristatyta“</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.digital-same">
+        <source>Same as the goods status above</source>
+        <target>Tokia pati kaip aukščiau nurodyta prekių būsena</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.digital-hint">
+        <source>Decides when the digital-content exception takes effect, once the customer has agreed to an immediate delivery.</source>
+        <target>Nustato, nuo kada taikoma skaitmeninio turinio išimtis, kai klientas sutiko, kad turinys būtų pateiktas nedelsiant.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.term">
+        <source>How long the deadline is</source>
+        <target>Koks ilgas terminas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.term-desc">
+        <source>The law sets 14 days as the minimum. Your shop may offer more.</source>
+        <target>Įstatymas nustato ne trumpesnį kaip 14 dienų terminą. Jūsų parduotuvė gali suteikti ilgesnį.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.days">
+        <source>Days to withdraw</source>
+        <target>Dienos sutarčiai atsisakyti</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.days-hint">
+        <source>Fourteen days is the shortest the law allows. Thirty is the longest this shop offers.</source>
+        <target>Keturiolika dienų yra trumpiausias įstatymo leidžiamas terminas. Trisdešimt yra ilgiausias, kurį čia galima nustatyti.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.refund">
+        <source>Refunding the customer</source>
+        <target>Pinigų grąžinimas klientui</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.refund-desc">
+        <source>Turn this off when invoices and credit notes come from an outside accounting system instead of PrestaShop's own.</source>
+        <target>Išjunkite, kai sąskaitas faktūras ir kreditines sąskaitas išrašo išorinė apskaitos sistema, o ne PrestaShop.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.native-slips">
+        <source>Use PrestaShop's native Credit Slips</source>
+        <target>Naudoti integruotus PrestaShop kredito kvitus</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.mode.standard">
+        <source>Standard</source>
+        <target>Standartinis</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.mode.custom-made">
+        <source>Excluded: made to order</source>
+        <target>Išimtis: pagamintas pagal užsakymą</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.mode.sealed">
+        <source>Excluded: sealed for hygiene</source>
+        <target>Išimtis: užantspauduotas dėl higienos</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.mode.service">
+        <source>Service</source>
+        <target>Paslauga</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.mode.digital">
+        <source>Digital content</source>
+        <target>Skaitmeninis turinys</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.statements">
+        <source>Statements</source>
+        <target>Pareiškimai</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.reason">
+        <source>Reason:</source>
+        <target>Priežastis:</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.order-customer">
+        <source>Order and customer</source>
+        <target>Užsakymas ir klientas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.order">
+        <source>Order</source>
+        <target>Užsakymas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.customer">
+        <source>Customer</source>
+        <target>Klientas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.email">
+        <source>E-mail</source>
+        <target>E-mail</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.ordered">
+        <source>Ordered</source>
+        <target>Užsakymo data</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.products">
+        <source>Products in the order</source>
+        <target>Užsakymo produktai</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.whole-order">
+        <source>The statement covers the whole order. Returning only part of it is not supported yet.</source>
+        <target>Pareiškimas apima visą užsakymą. Grąžinti tik dalį kol kas negalima.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.product">
+        <source>Product</source>
+        <target>Produktas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.qty">
+        <source>Qty</source>
+        <target>Kiekis</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.text">
+        <source>Statement text</source>
+        <target>Pareiškimo tekstas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.no-reason">
+        <source>The customer gave no reason. The right of withdrawal does not require one.</source>
+        <target>Klientas nenurodė priežasties. Teisė atsisakyti sutarties to nereikalauja.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.submitted-online">
+        <source>Submitted online %s</source>
+        <target>Pateikta internetu %s</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.durable-medium">
+        <source>acknowledgement sent by e-mail as a PDF (durable medium)</source>
+        <target>patvirtinimas išsiųstas el. paštu kaip PDF (patvarioji laikmena)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.deadline">
+        <source>Deadline</source>
+        <target>Terminas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.kind">
+        <source>Kind</source>
+        <target>Rūšis</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.goods">
+        <source>Goods</source>
+        <target>Prekės</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.service-digital">
+        <source>Service / digital content</source>
+        <target>Paslauga / skaitmeninis turinys</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.delivered">
+        <source>Delivered</source>
+        <target>Pristatymo data</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.concluded">
+        <source>Contract concluded</source>
+        <target>Sutarties sudarymo data</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.submitted">
+        <source>Submitted</source>
+        <target>Pateikimo data</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.no-start">
+        <source>The order never reached the status configured in Settings, so the deadline cannot be worked out yet.</source>
+        <target>Užsakymas dar nepasiekė Nustatymuose nurodytos būsenos, todėl termino kol kas apskaičiuoti negalima.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.progress">
+        <source>Progress</source>
+        <target>Eiga</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.step-submitted">
+        <source>Statement submitted</source>
+        <target>Pareiškimas pateiktas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.step-rejected">
+        <source>Statement rejected</source>
+        <target>Pareiškimas atmestas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.step-confirmed">
+        <source>Confirmed by the shop</source>
+        <target>Patvirtinta parduotuvės</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.waiting">
+        <source>Waiting</source>
+        <target>Laukiama</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.return">
+        <source>Return</source>
+        <target>Prekių grąžinimas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.return-auto">
+        <source>Created automatically, no number typed in</source>
+        <target>Sukurtas automatiškai, numerio įvesti nereikia</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.return-later">
+        <source>Appears once the statement is confirmed</source>
+        <target>Atsiras patvirtinus pareiškimą</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.refund">
+        <source>Refund</source>
+        <target>Pinigų grąžinimas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.refund-slip">
+        <source>Marked accepted. Issue the credit slip in Credit Slips</source>
+        <target>Pažymėta kaip priimta. Išrašykite kredito kvitą skiltyje Kredito kvitai</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.refund-external">
+        <source>Marked accepted. Refund to be processed through your accounting system</source>
+        <target>Pažymėta kaip priimta. Pinigų grąžinimą reikia atlikti Jūsų apskaitos sistemoje</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.refund-later">
+        <source>Appears once you click “Accept the return”</source>
+        <target>Atsiras paspaudus „Priimti grąžinimą“</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.confirm">
+        <source>Confirm</source>
+        <target>Patvirtinti</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.accept">
+        <source>Accept the return</source>
+        <target>Priimti grąžinimą</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.download-pdf">
+        <source>Download PDF</source>
+        <target>Atsisiųsti PDF</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.reject-reason">
+        <source>Reason for rejection</source>
+        <target>Atmetimo priežastis</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.reject">
+        <source>Reject the statement</source>
+        <target>Atmesti pareiškimą</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.list.intro">
+        <source>Statements submitted through the online withdrawal form. Confirming or rejecting one is done from its own page.</source>
+        <target>Pareiškimai, pateikti per internetinę sutarties atsisakymo formą. Patvirtinti arba atmesti pareiškimą galima jo puslapyje.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.in-progress">
+        <source>Return in progress</source>
+        <target>Grąžinimas vykdomas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.urgent">
+        <source>Deadline today or passed</source>
+        <target>Terminas baigiasi šiandien arba jau baigėsi</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.statement">
+        <source>Statement</source>
+        <target>Pareiškimas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.deadline">
+        <source>deadline: %s</source>
+        <target>terminas: %s</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.today">
+        <source>today</source>
+        <target>šiandien</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.overdue">
+        <source>overdue</source>
+        <target>pavėluota</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.pdf">
+        <source>PDF</source>
+        <target>PDF</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.pagination">
+        <source>Page %page% of %pages%, %total% entries</source>
+        <target>Puslapis %page% iš %pages%, įrašų iš viso: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.empty">
+        <source>No withdrawal statements yet.</source>
+        <target>Sutarties atsisakymo pareiškimų dar nėra.</target>
+      </trans-unit>
+
+      <!-- Dodatkowe pole na karcie produktu (quince_withdrawal.php, Form/WithdrawalModeChoiceType.php). -->
+      <trans-unit id="quince.withdrawal.field.desc">
+        <source>How this product is treated under the right of withdrawal. Leave at the default unless the law excludes it.</source>
+        <target>Kaip šiam produktui taikoma teisė atsisakyti sutarties. Palikite numatytąjį nustatymą, nebent įstatymas jį išskiria.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_standard">
+        <source>Standard: the right applies in full</source>
+        <target>Standartinis: teisė taikoma visa apimtimi</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_custom_made">
+        <source>Made to the customer's specification: excluded (Art. 16(c))</source>
+        <target>Pagamintas pagal kliento specifikaciją: išimtis (16 str. c punktas)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_sealed_hygiene">
+        <source>Sealed for health or hygiene reasons, excluded once unsealed (Art. 16(e))</source>
+        <target>Užantspauduotas dėl sveikatos apsaugos ar higienos priežasčių, išimtis pažeidus pakuotę (16 str. e punktas)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_service">
+        <source>Service, excluded once fully performed with the customer's consent (Art. 16(a))</source>
+        <target>Paslauga, išimtis, kai ji visiškai suteikta kliento sutikimu (16 str. a punktas)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_digital">
+        <source>Digital content not on a tangible medium, excluded once delivered with the customer's consent (Art. 16(m))</source>
+        <target>Skaitmeninis turinys, pateikiamas ne materialioje laikmenoje, išimtis, kai jis pateiktas kliento sutikimu (16 str. m punktas)</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

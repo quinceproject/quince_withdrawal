@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="fr-FR" datatype="plaintext" original="ModulesQuincewithdrawalShop">
+    <body>
+
+      <trans-unit id="quince.withdrawal.shop.submitted-msg">
+        <source>Your withdrawal request has been submitted.</source>
+        <target>Votre demande de rétractation a bien été envoyée.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.form-rejected">
+        <source>We could not accept this form. Please reload the page and try again.</source>
+        <target>Nous n'avons pas pu accepter ce formulaire. Veuillez recharger la page et réessayer.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.not-eligible">
+        <source>The right of withdrawal no longer applies to this order.</source>
+        <target>Le droit de rétractation ne s'applique plus à cette commande.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.withdrawals">
+        <source>Withdrawals</source>
+        <target>Rétractations</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.mail-subject">
+        <source>Withdrawal statement received</source>
+        <target>Déclaration de rétractation reçue</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.statement">
+        <source>Statement</source>
+        <target>Déclaration</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-submitted">
+        <source>Submitted, waiting for the shop to confirm</source>
+        <target>Envoyée, en attente de confirmation par la boutique</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-acknowledged">
+        <source>Confirmed by the shop</source>
+        <target>Confirmée par la boutique</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-accepted">
+        <source>Accepted, refund pending</source>
+        <target>Acceptée, remboursement en attente</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-rejected">
+        <source>Rejected</source>
+        <target>Rejetée</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.empty">
+        <source>You have no withdrawal statements.</source>
+        <target>Vous n'avez aucune déclaration de rétractation.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.right">
+        <source>Right of withdrawal</source>
+        <target>Droit de rétractation</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.reason">
+        <source>Reason (optional)</source>
+        <target>Motif (facultatif)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.reason-placeholder">
+        <source>You do not have to give one.</source>
+        <target>Vous n'êtes pas obligé d'en indiquer un.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.hint">
+        <source>You can withdraw from this order within %days% days, with no reason required. We will acknowledge receipt by e-mail, with a copy attached as a PDF.</source>
+        <target>Vous pouvez vous rétracter de cette commande dans un délai de %days% jours, sans avoir à vous justifier. Nous accuserons réception par e-mail, avec une copie jointe au format PDF.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.submit">
+        <source>Withdraw from this order</source>
+        <target>Se rétracter de cette commande</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

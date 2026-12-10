@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="uk-UA" datatype="plaintext" original="ModulesQuincewithdrawalShop">
+    <body>
+
+      <trans-unit id="quince.withdrawal.shop.submitted-msg">
+        <source>Your withdrawal request has been submitted.</source>
+        <target>Вашу заяву про відмову від договору подано.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.form-rejected">
+        <source>We could not accept this form. Please reload the page and try again.</source>
+        <target>Ми не змогли прийняти цю форму. Оновіть сторінку і спробуйте ще раз.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.not-eligible">
+        <source>The right of withdrawal no longer applies to this order.</source>
+        <target>Право на відмову від договору для цього замовлення вже не діє.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.withdrawals">
+        <source>Withdrawals</source>
+        <target>Відмови від договору</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.mail-subject">
+        <source>Withdrawal statement received</source>
+        <target>Ми отримали заяву про відмову від договору</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.statement">
+        <source>Statement</source>
+        <target>Заява</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-submitted">
+        <source>Submitted, waiting for the shop to confirm</source>
+        <target>Подано, очікує на підтвердження магазином</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-acknowledged">
+        <source>Confirmed by the shop</source>
+        <target>Підтверджено магазином</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-accepted">
+        <source>Accepted, refund pending</source>
+        <target>Прийнято, очікує на повернення коштів</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-rejected">
+        <source>Rejected</source>
+        <target>Відхилено</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.empty">
+        <source>You have no withdrawal statements.</source>
+        <target>У вас немає заяв про відмову від договору.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.right">
+        <source>Right of withdrawal</source>
+        <target>Право на відмову від договору</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.reason">
+        <source>Reason (optional)</source>
+        <target>Причина (необов'язково)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.reason-placeholder">
+        <source>You do not have to give one.</source>
+        <target>Ви не зобов'язані її вказувати.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.hint">
+        <source>You can withdraw from this order within %days% days, with no reason required. We will acknowledge receipt by e-mail, with a copy attached as a PDF.</source>
+        <target>Ви можете відмовитися від договору за цим замовленням протягом %days% дн. без пояснення причин. Ми підтвердимо отримання заяви листом e-mail з копією у вкладенні PDF.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.submit">
+        <source>Withdraw from this order</source>
+        <target>Відмовитися від договору</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

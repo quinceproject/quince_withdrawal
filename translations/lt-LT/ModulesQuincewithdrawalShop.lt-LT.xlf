@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lt-LT" datatype="plaintext" original="ModulesQuincewithdrawalShop">
+    <body>
+
+      <trans-unit id="quince.withdrawal.shop.submitted-msg">
+        <source>Your withdrawal request has been submitted.</source>
+        <target>Jūsų sutarties atsisakymo pareiškimas pateiktas.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.form-rejected">
+        <source>We could not accept this form. Please reload the page and try again.</source>
+        <target>Negalėjome priimti šios formos. Atnaujinkite puslapį ir bandykite dar kartą.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.not-eligible">
+        <source>The right of withdrawal no longer applies to this order.</source>
+        <target>Šiam užsakymui teisė atsisakyti sutarties nebetaikoma.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.withdrawals">
+        <source>Withdrawals</source>
+        <target>Sutarties atsisakymai</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.mail-subject">
+        <source>Withdrawal statement received</source>
+        <target>Gautas sutarties atsisakymo pareiškimas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.statement">
+        <source>Statement</source>
+        <target>Pareiškimas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-submitted">
+        <source>Submitted, waiting for the shop to confirm</source>
+        <target>Pateikta, laukiama parduotuvės patvirtinimo</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-acknowledged">
+        <source>Confirmed by the shop</source>
+        <target>Patvirtinta parduotuvės</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-accepted">
+        <source>Accepted, refund pending</source>
+        <target>Priimta, laukiama pinigų grąžinimo</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-rejected">
+        <source>Rejected</source>
+        <target>Atmesta</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.empty">
+        <source>You have no withdrawal statements.</source>
+        <target>Neturite sutarties atsisakymo pareiškimų.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.right">
+        <source>Right of withdrawal</source>
+        <target>Teisė atsisakyti sutarties</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.reason">
+        <source>Reason (optional)</source>
+        <target>Priežastis (neprivaloma)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.reason-placeholder">
+        <source>You do not have to give one.</source>
+        <target>Jos nurodyti neprivalote.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.hint">
+        <source>You can withdraw from this order within %days% days, with no reason required. We will acknowledge receipt by e-mail, with a copy attached as a PDF.</source>
+        <target>Šio užsakymo sutarties galite atsisakyti per %days% d., nenurodydami priežasties. Pareiškimo gavimą patvirtinsime el. paštu, pridėdami kopiją PDF formatu.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.submit">
+        <source>Withdraw from this order</source>
+        <target>Atsisakyti šio užsakymo sutarties</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

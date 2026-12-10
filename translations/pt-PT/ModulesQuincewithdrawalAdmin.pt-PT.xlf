@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="pt-PT" datatype="plaintext" original="ModulesQuincewithdrawalAdmin">
+    <body>
+
+      <trans-unit id="quince.withdrawal.name">
+        <source>Quince Withdrawal</source>
+        <target>Quince: livre resolução</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.desc">
+        <source>The right of withdrawal from a distance contract: an online statement form, an acknowledgement on a durable medium, and the deadlines and exceptions the law sets for it.</source>
+        <target>O direito de livre resolução de contratos celebrados à distância: um formulário de declaração online, a confirmação de receção num suporte duradouro e os prazos e exceções que a lei estabelece.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.uninstall">
+        <source>Uninstalling deletes every withdrawal statement on record. Export them first if you need to keep a copy.</source>
+        <target>A desinstalação apaga todas as declarações de livre resolução registadas. Exporte-as primeiro se precisar de guardar uma cópia.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Token de segurança inválido, tente novamente.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.saved">
+        <source>Settings saved.</source>
+        <target>Definições guardadas.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.not-found">
+        <source>That statement does not exist.</source>
+        <target>Essa declaração não existe.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.confirmed-msg">
+        <source>Statement confirmed.</source>
+        <target>Declaração confirmada.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.rejected-msg">
+        <source>Statement rejected.</source>
+        <target>Declaração rejeitada.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.reject-reason-required">
+        <source>A reason for rejection is required.</source>
+        <target>É necessário indicar um motivo de rejeição.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.status-submitted">
+        <source>Waiting for confirmation</source>
+        <target>A aguardar confirmação</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.status-acknowledged">
+        <source>Confirmed, waiting for the goods</source>
+        <target>Confirmada, a aguardar a devolução dos bens</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.status-accepted-slip">
+        <source>Accepted, issue credit slip</source>
+        <target>Aceite, emitir nota de crédito</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.status-accepted">
+        <source>Accepted, refund pending</source>
+        <target>Aceite, reembolso pendente</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.status-rejected">
+        <source>Rejected</source>
+        <target>Rejeitada</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.right">
+        <source>Right of withdrawal</source>
+        <target>Direito de livre resolução</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.open">
+        <source>Open</source>
+        <target>Abrir</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.settings.intro">
+        <source>A customer can withdraw from a distance contract within the term below, with no reason required. The exception for a given product is set on the product page, under "Right of withdrawal".</source>
+        <target>Um cliente pode resolver um contrato celebrado à distância dentro do prazo abaixo, sem ter de indicar o motivo. A exceção para um determinado produto define-se na página do produto, em "Direito de livre resolução".</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.save">
+        <source>Save changes</source>
+        <target>Guardar alterações</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.who">
+        <source>Who the right applies to</source>
+        <target>A quem se aplica o direito</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.who-desc">
+        <source>The right of withdrawal belongs to a consumer, not to a business buying for its own trade.</source>
+        <target>O direito de livre resolução pertence ao consumidor, não a uma empresa que compra para a sua atividade profissional.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode">
+        <source>Telling a consumer from a business</source>
+        <target>Distinguir um consumidor de uma empresa</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode-all">
+        <source>Treat every order as a consumer order</source>
+        <target>Tratar todas as encomendas como encomendas de consumidores</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode-company">
+        <source>An order with a company name on the invoice address is a business order</source>
+        <target>Uma encomenda com nome de empresa na morada de faturação é uma encomenda de empresa</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode-group">
+        <source>An order placed by a chosen customer group is a business order</source>
+        <target>Uma encomenda feita por um grupo de clientes escolhido é uma encomenda de empresa</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode-hint">
+        <source>When your shop sells only to consumers, the first option is the simplest and the safest.</source>
+        <target>Quando a sua loja vende apenas a consumidores, a primeira opção é a mais simples e a mais segura.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.group">
+        <source>Business customer group</source>
+        <target>Grupo de clientes empresariais</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.choose-group">
+        <source>Choose a group</source>
+        <target>Escolha um grupo</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.start">
+        <source>When the deadline starts</source>
+        <target>Quando começa a contar o prazo</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.start-desc">
+        <source>Goods, services and digital content each start the clock at a different moment. Pick the order status your shop uses for each.</source>
+        <target>Para bens, serviços e conteúdos digitais, o prazo começa a contar em momentos diferentes. Escolha o estado de encomenda que a sua loja usa em cada caso.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.goods-status">
+        <source>Goods: status that means "delivered"</source>
+        <target>Bens: estado que significa "entregue"</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.choose-status">
+        <source>Choose a status</source>
+        <target>Escolha um estado</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.goods-hint">
+        <source>The deadline for a physical product starts the day the customer receives it, not the day it is paid for.</source>
+        <target>Para um produto físico, o prazo começa a contar no dia em que o cliente o recebe, não no dia em que é pago.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.service-status">
+        <source>Service and digital content: status that means "contract concluded"</source>
+        <target>Serviços e conteúdos digitais: estado que significa "contrato celebrado"</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.service-hint">
+        <source>For a service there is no delivery to wait for, so the deadline starts once the order is placed. This is usually the status your shop uses for payment accepted.</source>
+        <target>Num serviço não há entrega por que esperar, por isso o prazo começa a contar quando a encomenda é feita. Normalmente é o estado que a sua loja usa para pagamento aceite.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.digital-status">
+        <source>Digital content: status that means "delivered"</source>
+        <target>Conteúdos digitais: estado que significa "entregue"</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.digital-same">
+        <source>Same as the goods status above</source>
+        <target>Igual ao estado dos bens acima</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.digital-hint">
+        <source>Decides when the digital-content exception takes effect, once the customer has agreed to an immediate delivery.</source>
+        <target>Determina quando produz efeito a exceção para conteúdos digitais, depois de o cliente ter consentido no fornecimento imediato.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.term">
+        <source>How long the deadline is</source>
+        <target>Qual é a duração do prazo</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.term-desc">
+        <source>The law sets 14 days as the minimum. Your shop may offer more.</source>
+        <target>A lei fixa um mínimo de 14 dias. A sua loja pode oferecer mais.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.days">
+        <source>Days to withdraw</source>
+        <target>Dias para a livre resolução</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.days-hint">
+        <source>Fourteen days is the shortest the law allows. Thirty is the longest this shop offers.</source>
+        <target>Catorze dias é o prazo mais curto que a lei permite. Trinta é o mais longo que esta loja oferece.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.refund">
+        <source>Refunding the customer</source>
+        <target>Reembolso ao cliente</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.refund-desc">
+        <source>Turn this off when invoices and credit notes come from an outside accounting system instead of PrestaShop's own.</source>
+        <target>Desative quando as faturas e as notas de crédito são emitidas por um sistema de contabilidade externo e não pelo próprio PrestaShop.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.native-slips">
+        <source>Use PrestaShop's native Credit Slips</source>
+        <target>Usar as Notas de crédito nativas do PrestaShop</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.mode.standard">
+        <source>Standard</source>
+        <target>Normal</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.mode.custom-made">
+        <source>Excluded: made to order</source>
+        <target>Excluído: feito por encomenda</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.mode.sealed">
+        <source>Excluded: sealed for hygiene</source>
+        <target>Excluído: selado por motivos de higiene</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.mode.service">
+        <source>Service</source>
+        <target>Serviço</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.mode.digital">
+        <source>Digital content</source>
+        <target>Conteúdo digital</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.statements">
+        <source>Statements</source>
+        <target>Declarações</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.reason">
+        <source>Reason:</source>
+        <target>Motivo:</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.order-customer">
+        <source>Order and customer</source>
+        <target>Encomenda e cliente</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.order">
+        <source>Order</source>
+        <target>Encomenda</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.customer">
+        <source>Customer</source>
+        <target>Cliente</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.email">
+        <source>E-mail</source>
+        <target>E-mail</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.ordered">
+        <source>Ordered</source>
+        <target>Data da encomenda</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.products">
+        <source>Products in the order</source>
+        <target>Produtos da encomenda</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.whole-order">
+        <source>The statement covers the whole order. Returning only part of it is not supported yet.</source>
+        <target>A declaração abrange toda a encomenda. A devolução de apenas uma parte ainda não é suportada.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.product">
+        <source>Product</source>
+        <target>Produto</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.qty">
+        <source>Qty</source>
+        <target>Qtd.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.text">
+        <source>Statement text</source>
+        <target>Texto da declaração</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.no-reason">
+        <source>The customer gave no reason. The right of withdrawal does not require one.</source>
+        <target>O cliente não indicou motivo. O direito de livre resolução não o exige.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.submitted-online">
+        <source>Submitted online %s</source>
+        <target>Apresentada online %s</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.durable-medium">
+        <source>acknowledgement sent by e-mail as a PDF (durable medium)</source>
+        <target>confirmação enviada por e-mail em PDF (suporte duradouro)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.deadline">
+        <source>Deadline</source>
+        <target>Prazo</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.kind">
+        <source>Kind</source>
+        <target>Tipo</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.goods">
+        <source>Goods</source>
+        <target>Bens</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.service-digital">
+        <source>Service / digital content</source>
+        <target>Serviço / conteúdo digital</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.delivered">
+        <source>Delivered</source>
+        <target>Data de entrega</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.concluded">
+        <source>Contract concluded</source>
+        <target>Data de celebração do contrato</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.submitted">
+        <source>Submitted</source>
+        <target>Data de apresentação</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.no-start">
+        <source>The order never reached the status configured in Settings, so the deadline cannot be worked out yet.</source>
+        <target>A encomenda nunca atingiu o estado configurado nas Definições, por isso ainda não é possível calcular o prazo.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.progress">
+        <source>Progress</source>
+        <target>Progresso</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.step-submitted">
+        <source>Statement submitted</source>
+        <target>Declaração apresentada</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.step-rejected">
+        <source>Statement rejected</source>
+        <target>Declaração rejeitada</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.step-confirmed">
+        <source>Confirmed by the shop</source>
+        <target>Confirmada pela loja</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.waiting">
+        <source>Waiting</source>
+        <target>A aguardar</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.return">
+        <source>Return</source>
+        <target>Devolução</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.return-auto">
+        <source>Created automatically, no number typed in</source>
+        <target>Criada automaticamente, sem introduzir nenhum número</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.return-later">
+        <source>Appears once the statement is confirmed</source>
+        <target>Aparece depois de a declaração ser confirmada</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.refund">
+        <source>Refund</source>
+        <target>Reembolso</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.refund-slip">
+        <source>Marked accepted. Issue the credit slip in Credit Slips</source>
+        <target>Marcada como aceite. Emita a nota de crédito em Notas de crédito</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.refund-external">
+        <source>Marked accepted. Refund to be processed through your accounting system</source>
+        <target>Marcada como aceite. O reembolso deve ser processado no seu sistema de contabilidade</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.refund-later">
+        <source>Appears once you click “Accept the return”</source>
+        <target>Aparece depois de clicar em “Aceitar a devolução”</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.confirm">
+        <source>Confirm</source>
+        <target>Confirmar</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.accept">
+        <source>Accept the return</source>
+        <target>Aceitar a devolução</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.download-pdf">
+        <source>Download PDF</source>
+        <target>Descarregar PDF</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.reject-reason">
+        <source>Reason for rejection</source>
+        <target>Motivo da rejeição</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.reject">
+        <source>Reject the statement</source>
+        <target>Rejeitar a declaração</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.list.intro">
+        <source>Statements submitted through the online withdrawal form. Confirming or rejecting one is done from its own page.</source>
+        <target>Declarações apresentadas através do formulário de livre resolução online. A confirmação ou rejeição faz-se na página de cada declaração.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.in-progress">
+        <source>Return in progress</source>
+        <target>Devolução em curso</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.urgent">
+        <source>Deadline today or passed</source>
+        <target>Prazo termina hoje ou já terminou</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.statement">
+        <source>Statement</source>
+        <target>Declaração</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.deadline">
+        <source>deadline: %s</source>
+        <target>prazo: %s</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.today">
+        <source>today</source>
+        <target>hoje</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.overdue">
+        <source>overdue</source>
+        <target>fora de prazo</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.pdf">
+        <source>PDF</source>
+        <target>PDF</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.pagination">
+        <source>Page %page% of %pages%, %total% entries</source>
+        <target>Página %page% de %pages%, total de registos: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.empty">
+        <source>No withdrawal statements yet.</source>
+        <target>Ainda não há declarações de livre resolução.</target>
+      </trans-unit>
+
+      <!-- Dodatkowe pole na karcie produktu (quince_withdrawal.php, Form/WithdrawalModeChoiceType.php). -->
+      <trans-unit id="quince.withdrawal.field.desc">
+        <source>How this product is treated under the right of withdrawal. Leave at the default unless the law excludes it.</source>
+        <target>Como este produto é tratado no âmbito do direito de livre resolução. Mantenha a predefinição, a menos que a lei o exclua.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_standard">
+        <source>Standard: the right applies in full</source>
+        <target>Normal: o direito aplica-se na totalidade</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_custom_made">
+        <source>Made to the customer's specification: excluded (Art. 16(c))</source>
+        <target>Feito segundo as especificações do cliente: excluído (art. 16.º, alínea c))</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_sealed_hygiene">
+        <source>Sealed for health or hygiene reasons, excluded once unsealed (Art. 16(e))</source>
+        <target>Selado por motivos de saúde ou de higiene, excluído depois de aberto (art. 16.º, alínea e))</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_service">
+        <source>Service, excluded once fully performed with the customer's consent (Art. 16(a))</source>
+        <target>Serviço, excluído depois de integralmente prestado com o consentimento do cliente (art. 16.º, alínea a))</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_digital">
+        <source>Digital content not on a tangible medium, excluded once delivered with the customer's consent (Art. 16(m))</source>
+        <target>Conteúdo digital sem suporte material, excluído depois de fornecido com o consentimento do cliente (art. 16.º, alínea m))</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
