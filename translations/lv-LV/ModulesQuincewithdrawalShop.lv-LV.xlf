@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lv-LV" datatype="plaintext" original="ModulesQuincewithdrawalShop">
+    <body>
+
+      <trans-unit id="quince.withdrawal.shop.submitted-msg">
+        <source>Your withdrawal request has been submitted.</source>
+        <target>Jūsu atteikuma pieprasījums ir iesniegts.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.form-rejected">
+        <source>We could not accept this form. Please reload the page and try again.</source>
+        <target>Mēs nevarējām pieņemt šo veidlapu. Lūdzu, pārlādējiet lapu un mēģiniet vēlreiz.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.not-eligible">
+        <source>The right of withdrawal no longer applies to this order.</source>
+        <target>Atteikuma tiesības uz šo pasūtījumu vairs neattiecas.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.withdrawals">
+        <source>Withdrawals</source>
+        <target>Atteikumi</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.mail-subject">
+        <source>Withdrawal statement received</source>
+        <target>Atteikuma paziņojums saņemts</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.statement">
+        <source>Statement</source>
+        <target>Paziņojums</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-submitted">
+        <source>Submitted, waiting for the shop to confirm</source>
+        <target>Iesniegts, gaida veikala apstiprinājumu</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-acknowledged">
+        <source>Confirmed by the shop</source>
+        <target>Veikals apstiprinājis</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-accepted">
+        <source>Accepted, refund pending</source>
+        <target>Pieņemts, gaida naudas atmaksu</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-rejected">
+        <source>Rejected</source>
+        <target>Noraidīts</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.empty">
+        <source>You have no withdrawal statements.</source>
+        <target>Jums nav neviena atteikuma paziņojuma.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.right">
+        <source>Right of withdrawal</source>
+        <target>Atteikuma tiesības</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.reason">
+        <source>Reason (optional)</source>
+        <target>Iemesls (nav obligāts)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.reason-placeholder">
+        <source>You do not have to give one.</source>
+        <target>Jums tas nav jānorāda.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.hint">
+        <source>You can withdraw from this order within %days% days, with no reason required. We will acknowledge receipt by e-mail, with a copy attached as a PDF.</source>
+        <target>Jūs varat atteikties no šī pasūtījuma %days% dienu laikā, nenorādot iemeslu. Mēs apstiprināsim saņemšanu pa e-pastu un pievienosim kopiju PDF formātā.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.submit">
+        <source>Withdraw from this order</source>
+        <target>Atteikties no šī pasūtījuma</target>
+      </trans-unit>
+
+      <!-- Zgoda przy usłudze albo treści cyfrowej w zamówieniu (quince_withdrawal.php, checkbox w kasie). -->
+      <trans-unit id="quince.withdrawal.shop.consent-immediate">
+        <source>I agree that performance of the service, or delivery of the digital content in this order, starts immediately, and I acknowledge that I lose my right of withdrawal once it has been fully performed or delivered.</source>
+        <target>Es piekrītu, ka pakalpojuma sniegšana vai digitālā satura piegāde šajā pasūtījumā sākas nekavējoties, un apzinos, ka zaudēju atteikuma tiesības, tiklīdz pakalpojums ir pilnībā sniegts vai saturs ir piegādāts.</target>
+      </trans-unit>
+
+      <!-- PDF z potwierdzeniem otrzymania oświadczenia, wysyłany klientowi (src/Service/PdfGenerator.php). -->
+      <trans-unit id="quince.withdrawal.shop.pdf-title">
+        <source>Acknowledgement of withdrawal</source>
+        <target>Apstiprinājums par paziņojuma par atteikumu saņemšanu</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-reference">
+        <source>Reference</source>
+        <target>Paziņojuma numurs</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-submitted">
+        <source>Submitted</source>
+        <target>Iesniegšanas datums</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-order">
+        <source>Order</source>
+        <target>Pasūtījums</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-customer">
+        <source>Customer</source>
+        <target>Klients</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-intro">
+        <source>We confirm receipt of your statement of withdrawal from the contract for order %order%, submitted on %date%.</source>
+        <target>Apstiprinām, ka esam saņēmuši Jūsu paziņojumu par atteikumu no līguma, kas noslēgts ar pasūtījumu %order%, iesniegtu %date%.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-reason">
+        <source>Reason given</source>
+        <target>Norādītais iemesls</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-next">
+        <source>What happens next</source>
+        <target>Kas notiks tālāk</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-legal">
+        <source>No reason is required for withdrawal. The shop will confirm acceptance separately. If the order contains goods, please return them without undue delay. Any amount already paid will be refunded once the shop has received the goods back, or proof that they have been sent, whichever is earlier.</source>
+        <target>Atteikumam nav jānorāda iemesls. Veikals atsevišķi apstiprinās tā pieņemšanu. Ja pasūtījumā ir preces, lūdzu, atdodiet tās bez nepamatotas kavēšanās. Jau samaksātā summa tiks atmaksāta, kad veikals būs saņēmis preces atpakaļ vai pierādījumu par to nosūtīšanu, atkarībā no tā, kas notiek agrāk.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

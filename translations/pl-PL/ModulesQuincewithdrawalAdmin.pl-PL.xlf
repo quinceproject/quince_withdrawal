@@ -435,6 +435,18 @@
         <target>Treści cyfrowe bez nośnika materialnego, wyłączone po dostarczeniu za zgodą klienta (art. 16 lit. m)</target>
       </trans-unit>
 
+      <!-- Zakładka ekranu (WithdrawalController::tabs). -->
+      <trans-unit id="quince.withdrawal.tab.settings">
+        <source>Settings</source>
+        <target>Ustawienia</target>
+      </trans-unit>
+
+      <!-- Nazwa zakładki modułu w menu panelu (wording zakładki AdminQuinceWithdrawal). -->
+      <trans-unit id="quince.withdrawal.tab.name">
+        <source>Withdrawal</source>
+        <target>Odstąpienie od umowy</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

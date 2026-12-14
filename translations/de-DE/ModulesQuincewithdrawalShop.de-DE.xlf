@@ -72,6 +72,50 @@
         <target>Diese Bestellung widerrufen</target>
       </trans-unit>
 
+      <!-- Zgoda przy usłudze albo treści cyfrowej w zamówieniu (quince_withdrawal.php, checkbox w kasie). -->
+      <trans-unit id="quince.withdrawal.shop.consent-immediate">
+        <source>I agree that performance of the service, or delivery of the digital content in this order, starts immediately, and I acknowledge that I lose my right of withdrawal once it has been fully performed or delivered.</source>
+        <target>Ich stimme zu, dass mit der Ausführung der Dienstleistung bzw. der Bereitstellung der digitalen Inhalte aus dieser Bestellung sofort begonnen wird, und nehme zur Kenntnis, dass ich mein Widerrufsrecht verliere, sobald diese vollständig erbracht bzw. bereitgestellt wurden.</target>
+      </trans-unit>
+
+      <!-- PDF z potwierdzeniem otrzymania oświadczenia, wysyłany klientowi (src/Service/PdfGenerator.php). -->
+      <trans-unit id="quince.withdrawal.shop.pdf-title">
+        <source>Acknowledgement of withdrawal</source>
+        <target>Eingangsbestätigung Ihrer Widerrufserklärung</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-reference">
+        <source>Reference</source>
+        <target>Nummer der Erklärung</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-submitted">
+        <source>Submitted</source>
+        <target>Eingereicht am</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-order">
+        <source>Order</source>
+        <target>Bestellung</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-customer">
+        <source>Customer</source>
+        <target>Kunde</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-intro">
+        <source>We confirm receipt of your statement of withdrawal from the contract for order %order%, submitted on %date%.</source>
+        <target>Wir bestätigen den Eingang Ihrer Erklärung über den Widerruf des Vertrags aus der Bestellung %order%, eingereicht am %date%.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-reason">
+        <source>Reason given</source>
+        <target>Angegebener Grund</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-next">
+        <source>What happens next</source>
+        <target>Wie es weitergeht</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-legal">
+        <source>No reason is required for withdrawal. The shop will confirm acceptance separately. If the order contains goods, please return them without undue delay. Any amount already paid will be refunded once the shop has received the goods back, or proof that they have been sent, whichever is earlier.</source>
+        <target>Der Widerruf muss nicht begründet werden. Der Shop bestätigt die Annahme gesondert. Enthält die Bestellung Waren, senden Sie diese bitte unverzüglich zurück. Bereits gezahlte Beträge werden erstattet, sobald der Shop die Waren zurückerhalten hat oder Sie den Nachweis erbracht haben, dass Sie die Waren zurückgesandt haben, je nachdem, welches der frühere Zeitpunkt ist.</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

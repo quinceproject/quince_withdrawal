@@ -435,6 +435,18 @@
         <target>Digitale Inhalte, die nicht auf einem körperlichen Datenträger geliefert werden, ausgeschlossen nach Bereitstellung mit Zustimmung des Kunden (Art. 16 Buchst. m)</target>
       </trans-unit>
 
+      <!-- Zakładka ekranu (WithdrawalController::tabs). -->
+      <trans-unit id="quince.withdrawal.tab.settings">
+        <source>Settings</source>
+        <target>Einstellungen</target>
+      </trans-unit>
+
+      <!-- Nazwa zakładki modułu w menu panelu (wording zakładki AdminQuinceWithdrawal). -->
+      <trans-unit id="quince.withdrawal.tab.name">
+        <source>Withdrawal</source>
+        <target>Widerruf</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

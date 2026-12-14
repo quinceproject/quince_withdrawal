@@ -57,7 +57,7 @@ class Quince_Withdrawal extends Module
     {
         $this->name = 'quince_withdrawal';
         $this->tab = 'administration';
-        $this->version = '0.2.10';
+        $this->version = '0.2.11';
         $this->author = 'Quince Project';
         $this->need_instance = 0;
         $this->ps_versions_compliancy = ['min' => '9.2.0', 'max' => '9.99.99'];
@@ -282,8 +282,11 @@ class Quince_Withdrawal extends Module
         $tab->active = 1;
         $tab->wording = 'Withdrawal';
         $tab->wording_domain = self::DOMAIN_ADMIN;
+        // Nazwa w każdym języku z tłumaczeń modułu; `wording` wyżej pozwala
+        // rdzeniowi przetłumaczyć ją też w języku doinstalowanym później.
         foreach (Language::getLanguages(false) as $lang) {
-            $tab->name[$lang['id_lang']] = 'Withdrawal';
+            $nazwa = Context::getContext()->getTranslator()->trans('Withdrawal', [], self::DOMAIN_ADMIN, $lang['locale']);
+            $tab->name[$lang['id_lang']] = $nazwa !== '' ? $nazwa : 'Withdrawal';
         }
 
         return (bool) $tab->add();

@@ -435,6 +435,18 @@
         <target>Цифровий вміст не на матеріальному носії, виняток після надання за згодою клієнта (ст. 16, п. m)</target>
       </trans-unit>
 
+      <!-- Zakładka ekranu (WithdrawalController::tabs). -->
+      <trans-unit id="quince.withdrawal.tab.settings">
+        <source>Settings</source>
+        <target>Налаштування</target>
+      </trans-unit>
+
+      <!-- Nazwa zakładki modułu w menu panelu (wording zakładki AdminQuinceWithdrawal). -->
+      <trans-unit id="quince.withdrawal.tab.name">
+        <source>Withdrawal</source>
+        <target>Відмова від договору</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

@@ -72,6 +72,50 @@
         <target>Odstoupit od této objednávky</target>
       </trans-unit>
 
+      <!-- Zgoda przy usłudze albo treści cyfrowej w zamówieniu (quince_withdrawal.php, checkbox w kasie). -->
+      <trans-unit id="quince.withdrawal.shop.consent-immediate">
+        <source>I agree that performance of the service, or delivery of the digital content in this order, starts immediately, and I acknowledge that I lose my right of withdrawal once it has been fully performed or delivered.</source>
+        <target>Souhlasím s tím, aby poskytování služby nebo dodání digitálního obsahu z této objednávky začalo ihned, a beru na vědomí, že po jejich úplném poskytnutí nebo dodání ztrácím právo odstoupit od smlouvy.</target>
+      </trans-unit>
+
+      <!-- PDF z potwierdzeniem otrzymania oświadczenia, wysyłany klientowi (src/Service/PdfGenerator.php). -->
+      <trans-unit id="quince.withdrawal.shop.pdf-title">
+        <source>Acknowledgement of withdrawal</source>
+        <target>Potvrzení o přijetí oznámení o odstoupení od smlouvy</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-reference">
+        <source>Reference</source>
+        <target>Číslo oznámení</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-submitted">
+        <source>Submitted</source>
+        <target>Datum podání</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-order">
+        <source>Order</source>
+        <target>Objednávka</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-customer">
+        <source>Customer</source>
+        <target>Zákazník</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-intro">
+        <source>We confirm receipt of your statement of withdrawal from the contract for order %order%, submitted on %date%.</source>
+        <target>Potvrzujeme přijetí Vašeho oznámení o odstoupení od smlouvy uzavřené objednávkou %order%, podaného dne %date%.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-reason">
+        <source>Reason given</source>
+        <target>Uvedený důvod</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-next">
+        <source>What happens next</source>
+        <target>Co bude dál</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-legal">
+        <source>No reason is required for withdrawal. The shop will confirm acceptance separately. If the order contains goods, please return them without undue delay. Any amount already paid will be refunded once the shop has received the goods back, or proof that they have been sent, whichever is earlier.</source>
+        <target>Odstoupení od smlouvy nevyžaduje uvedení důvodu. Obchod jeho přijetí potvrdí samostatně. Pokud objednávka zahrnuje zboží, vraťte ho prosím bez zbytečného odkladu. Již zaplacená částka bude vrácena poté, co obchod obdrží zboží zpět nebo doklad o jeho odeslání, podle toho, co nastane dříve.</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

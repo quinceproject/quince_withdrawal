@@ -435,6 +435,18 @@
         <target>Digitálny obsah nedodávaný na hmotnom nosiči, vylúčené po dodaní so súhlasom zákazníka (čl. 16 písm. m))</target>
       </trans-unit>
 
+      <!-- Zakładka ekranu (WithdrawalController::tabs). -->
+      <trans-unit id="quince.withdrawal.tab.settings">
+        <source>Settings</source>
+        <target>Nastavenia</target>
+      </trans-unit>
+
+      <!-- Nazwa zakładki modułu w menu panelu (wording zakładki AdminQuinceWithdrawal). -->
+      <trans-unit id="quince.withdrawal.tab.name">
+        <source>Withdrawal</source>
+        <target>Odstúpenie od zmluvy</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

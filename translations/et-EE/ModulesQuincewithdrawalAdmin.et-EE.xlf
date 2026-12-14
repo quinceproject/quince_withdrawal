@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="et-EE" datatype="plaintext" original="ModulesQuincewithdrawalAdmin">
+    <body>
+
+      <trans-unit id="quince.withdrawal.name">
+        <source>Quince Withdrawal</source>
+        <target>Quince Withdrawal</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.desc">
+        <source>The right of withdrawal from a distance contract: an online statement form, an acknowledgement on a durable medium, and the deadlines and exceptions the law sets for it.</source>
+        <target>Sidevahendi abil sõlmitud lepingust taganemise õigus: veebipõhine avalduse vorm, kinnitus püsival andmekandjal ning seadusega määratud tähtajad ja erandid.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.uninstall">
+        <source>Uninstalling deletes every withdrawal statement on record. Export them first if you need to keep a copy.</source>
+        <target>Mooduli eemaldamine kustutab kõik salvestatud taganemisavaldused. Kui vajate koopiat, eksportige need enne.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Vigane turvamärgis, palun proovige uuesti.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.saved">
+        <source>Settings saved.</source>
+        <target>Seaded salvestatud.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.not-found">
+        <source>That statement does not exist.</source>
+        <target>Sellist avaldust pole olemas.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.confirmed-msg">
+        <source>Statement confirmed.</source>
+        <target>Avaldus kinnitatud.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.rejected-msg">
+        <source>Statement rejected.</source>
+        <target>Avaldus tagasi lükatud.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.reject-reason-required">
+        <source>A reason for rejection is required.</source>
+        <target>Tagasilükkamise põhjus on kohustuslik.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.status-submitted">
+        <source>Waiting for confirmation</source>
+        <target>Ootab kinnitamist</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.status-acknowledged">
+        <source>Confirmed, waiting for the goods</source>
+        <target>Kinnitatud, ootab kaupa</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.status-accepted-slip">
+        <source>Accepted, issue credit slip</source>
+        <target>Aktsepteeritud, väljastage kreeditarve</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.status-accepted">
+        <source>Accepted, refund pending</source>
+        <target>Aktsepteeritud, raha tagastamine ootel</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.status-rejected">
+        <source>Rejected</source>
+        <target>Tagasi lükatud</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.right">
+        <source>Right of withdrawal</source>
+        <target>Taganemisõigus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.open">
+        <source>Open</source>
+        <target>Ava</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.settings.intro">
+        <source>A customer can withdraw from a distance contract within the term below, with no reason required. The exception for a given product is set on the product page, under "Right of withdrawal".</source>
+        <target>Tarbija võib sidevahendi abil sõlmitud lepingust taganeda allpool määratud tähtaja jooksul ilma põhjust esitamata. Konkreetse toote erand määratakse tootelehel jaotises „Taganemisõigus”.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.save">
+        <source>Save changes</source>
+        <target>Salvesta muudatused</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.who">
+        <source>Who the right applies to</source>
+        <target>Kellele õigus kehtib</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.who-desc">
+        <source>The right of withdrawal belongs to a consumer, not to a business buying for its own trade.</source>
+        <target>Taganemisõigus on tarbijal, mitte ettevõttel, kes ostab oma majandus- või kutsetegevuse jaoks.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode">
+        <source>Telling a consumer from a business</source>
+        <target>Tarbija ja ettevõtte eristamine</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode-all">
+        <source>Treat every order as a consumer order</source>
+        <target>Käsitle iga tellimust tarbija tellimusena</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode-company">
+        <source>An order with a company name on the invoice address is a business order</source>
+        <target>Tellimus, mille arveaadressil on ettevõtte nimi, on ettevõtte tellimus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode-group">
+        <source>An order placed by a chosen customer group is a business order</source>
+        <target>Valitud kliendigrupi esitatud tellimus on ettevõtte tellimus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.mode-hint">
+        <source>When your shop sells only to consumers, the first option is the simplest and the safest.</source>
+        <target>Kui Teie pood müüb ainult tarbijatele, on esimene valik kõige lihtsam ja turvalisem.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.group">
+        <source>Business customer group</source>
+        <target>Ettevõtetest klientide grupp</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.choose-group">
+        <source>Choose a group</source>
+        <target>Valige grupp</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.start">
+        <source>When the deadline starts</source>
+        <target>Millal tähtaeg algab</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.start-desc">
+        <source>Goods, services and digital content each start the clock at a different moment. Pick the order status your shop uses for each.</source>
+        <target>Kaupade, teenuste ja digitaalse sisu puhul hakkab tähtaeg kulgema eri hetkel. Valige igaühe jaoks tellimuse olek, mida Teie pood kasutab.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.goods-status">
+        <source>Goods: status that means "delivered"</source>
+        <target>Kaubad: olek, mis tähendab „kohale toimetatud”</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.choose-status">
+        <source>Choose a status</source>
+        <target>Valige olek</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.goods-hint">
+        <source>The deadline for a physical product starts the day the customer receives it, not the day it is paid for.</source>
+        <target>Füüsilise toote puhul algab tähtaeg päeval, mil klient selle kätte saab, mitte päeval, mil selle eest makstakse.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.service-status">
+        <source>Service and digital content: status that means "contract concluded"</source>
+        <target>Teenus ja digitaalne sisu: olek, mis tähendab „leping sõlmitud”</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.service-hint">
+        <source>For a service there is no delivery to wait for, so the deadline starts once the order is placed. This is usually the status your shop uses for payment accepted.</source>
+        <target>Teenuse puhul pole kohaletoimetamist, mida oodata, seega algab tähtaeg tellimuse esitamisest. Tavaliselt on see olek, mida Teie pood kasutab makse vastuvõtmise kohta.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.digital-status">
+        <source>Digital content: status that means "delivered"</source>
+        <target>Digitaalne sisu: olek, mis tähendab „kohale toimetatud”</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.digital-same">
+        <source>Same as the goods status above</source>
+        <target>Sama mis ülal kaupade olek</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.digital-hint">
+        <source>Decides when the digital-content exception takes effect, once the customer has agreed to an immediate delivery.</source>
+        <target>Määrab, millal hakkab kehtima digitaalse sisu erand, kui klient on nõustunud viivitamatu üleandmisega.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.term">
+        <source>How long the deadline is</source>
+        <target>Kui pikk on tähtaeg</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.term-desc">
+        <source>The law sets 14 days as the minimum. Your shop may offer more.</source>
+        <target>Seadus määrab miinimumiks 14 päeva. Teie pood võib pakkuda rohkem.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.days">
+        <source>Days to withdraw</source>
+        <target>Taganemiseks päevi</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.days-hint">
+        <source>Fourteen days is the shortest the law allows. Thirty is the longest this shop offers.</source>
+        <target>Neliteist päeva on lühim, mida seadus lubab. Kolmkümmend on pikim, mida see pood pakub.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.refund">
+        <source>Refunding the customer</source>
+        <target>Raha tagastamine kliendile</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.refund-desc">
+        <source>Turn this off when invoices and credit notes come from an outside accounting system instead of PrestaShop's own.</source>
+        <target>Lülitage see välja, kui arved ja kreeditarved tulevad välisest raamatupidamissüsteemist, mitte PrestaShopist.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.settings.native-slips">
+        <source>Use PrestaShop's native Credit Slips</source>
+        <target>Kasuta PrestaShopi kreeditarveid</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.mode.standard">
+        <source>Standard</source>
+        <target>Tavaline</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.mode.custom-made">
+        <source>Excluded: made to order</source>
+        <target>Välistatud: valmistatud tellimuse järgi</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.mode.sealed">
+        <source>Excluded: sealed for hygiene</source>
+        <target>Välistatud: hügieenilistel põhjustel pitseeritud</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.mode.service">
+        <source>Service</source>
+        <target>Teenus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.mode.digital">
+        <source>Digital content</source>
+        <target>Digitaalne sisu</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.statements">
+        <source>Statements</source>
+        <target>Avaldused</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.reason">
+        <source>Reason:</source>
+        <target>Põhjus:</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.order-customer">
+        <source>Order and customer</source>
+        <target>Tellimus ja klient</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.order">
+        <source>Order</source>
+        <target>Tellimus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.customer">
+        <source>Customer</source>
+        <target>Klient</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.email">
+        <source>E-mail</source>
+        <target>E-mail</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.ordered">
+        <source>Ordered</source>
+        <target>Tellitud</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.products">
+        <source>Products in the order</source>
+        <target>Tellimuse tooted</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.whole-order">
+        <source>The statement covers the whole order. Returning only part of it is not supported yet.</source>
+        <target>Avaldus hõlmab kogu tellimust. Ainult osa tagastamist veel ei toetata.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.product">
+        <source>Product</source>
+        <target>Toode</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.qty">
+        <source>Qty</source>
+        <target>Kogus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.text">
+        <source>Statement text</source>
+        <target>Avalduse tekst</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.no-reason">
+        <source>The customer gave no reason. The right of withdrawal does not require one.</source>
+        <target>Klient ei esitanud põhjust. Taganemisõigus seda ei nõua.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.submitted-online">
+        <source>Submitted online %s</source>
+        <target>Esitatud veebis %s</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.durable-medium">
+        <source>acknowledgement sent by e-mail as a PDF (durable medium)</source>
+        <target>kinnitus saadeti e-postiga PDF-failina (püsiv andmekandja)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.deadline">
+        <source>Deadline</source>
+        <target>Tähtaeg</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.kind">
+        <source>Kind</source>
+        <target>Tüüp</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.goods">
+        <source>Goods</source>
+        <target>Kaubad</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.service-digital">
+        <source>Service / digital content</source>
+        <target>Teenus / digitaalne sisu</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.delivered">
+        <source>Delivered</source>
+        <target>Kohale toimetatud</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.concluded">
+        <source>Contract concluded</source>
+        <target>Leping sõlmitud</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.submitted">
+        <source>Submitted</source>
+        <target>Esitatud</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.no-start">
+        <source>The order never reached the status configured in Settings, so the deadline cannot be worked out yet.</source>
+        <target>Tellimus ei jõudnud kunagi seadetes määratud olekusse, seega ei saa tähtaega veel välja arvutada.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.progress">
+        <source>Progress</source>
+        <target>Edenemine</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.step-submitted">
+        <source>Statement submitted</source>
+        <target>Avaldus esitatud</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.step-rejected">
+        <source>Statement rejected</source>
+        <target>Avaldus tagasi lükatud</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.step-confirmed">
+        <source>Confirmed by the shop</source>
+        <target>Pood kinnitas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.waiting">
+        <source>Waiting</source>
+        <target>Ootel</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.return">
+        <source>Return</source>
+        <target>Tagastus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.return-auto">
+        <source>Created automatically, no number typed in</source>
+        <target>Loodud automaatselt, numbrit pole sisestatud</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.return-later">
+        <source>Appears once the statement is confirmed</source>
+        <target>Ilmub pärast avalduse kinnitamist</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.refund">
+        <source>Refund</source>
+        <target>Raha tagastamine</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.refund-slip">
+        <source>Marked accepted. Issue the credit slip in Credit Slips</source>
+        <target>Märgitud aktsepteerituks. Väljastage kreeditarve jaotises Kreeditarved</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.refund-external">
+        <source>Marked accepted. Refund to be processed through your accounting system</source>
+        <target>Märgitud aktsepteerituks. Raha tagastatakse Teie raamatupidamissüsteemi kaudu</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.refund-later">
+        <source>Appears once you click “Accept the return”</source>
+        <target>Ilmub pärast nupu „Aktsepteeri tagastus” klõpsamist</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.confirm">
+        <source>Confirm</source>
+        <target>Kinnita</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.accept">
+        <source>Accept the return</source>
+        <target>Aktsepteeri tagastus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.download-pdf">
+        <source>Download PDF</source>
+        <target>Laadi PDF alla</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.reject-reason">
+        <source>Reason for rejection</source>
+        <target>Tagasilükkamise põhjus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.statement.reject">
+        <source>Reject the statement</source>
+        <target>Lükka avaldus tagasi</target>
+      </trans-unit>
+
+      <trans-unit id="quince.withdrawal.list.intro">
+        <source>Statements submitted through the online withdrawal form. Confirming or rejecting one is done from its own page.</source>
+        <target>Veebipõhise taganemisvormi kaudu esitatud avaldused. Avalduse kinnitamine või tagasilükkamine toimub selle avalduse enda lehel.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.in-progress">
+        <source>Return in progress</source>
+        <target>Tagastus pooleli</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.urgent">
+        <source>Deadline today or passed</source>
+        <target>Tähtaeg täna või möödunud</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.statement">
+        <source>Statement</source>
+        <target>Avaldus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.deadline">
+        <source>deadline: %s</source>
+        <target>tähtaeg: %s</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.today">
+        <source>today</source>
+        <target>täna</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.overdue">
+        <source>overdue</source>
+        <target>tähtaeg möödunud</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.pdf">
+        <source>PDF</source>
+        <target>PDF</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.pagination">
+        <source>Page %page% of %pages%, %total% entries</source>
+        <target>Lehekülg %page% / %pages%, kirjeid kokku %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.list.empty">
+        <source>No withdrawal statements yet.</source>
+        <target>Taganemisavaldusi veel pole.</target>
+      </trans-unit>
+
+      <!-- Dodatkowe pole na karcie produktu (quince_withdrawal.php, Form/WithdrawalModeChoiceType.php). -->
+      <trans-unit id="quince.withdrawal.field.desc">
+        <source>How this product is treated under the right of withdrawal. Leave at the default unless the law excludes it.</source>
+        <target>Kuidas seda toodet taganemisõiguse puhul käsitletakse. Jätke vaikeväärtus, kui seadus seda ei välista.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_standard">
+        <source>Standard: the right applies in full</source>
+        <target>Tavaline: õigus kehtib täielikult</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_custom_made">
+        <source>Made to the customer's specification: excluded (Art. 16(c))</source>
+        <target>Valmistatud kliendi spetsifikatsiooni järgi: välistatud (art 16 punkt c)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_sealed_hygiene">
+        <source>Sealed for health or hygiene reasons, excluded once unsealed (Art. 16(e))</source>
+        <target>Pitseeritud tervisekaitse või hügieeni põhjustel, välistatud pärast pitseri avamist (art 16 punkt e)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_service">
+        <source>Service, excluded once fully performed with the customer's consent (Art. 16(a))</source>
+        <target>Teenus, välistatud pärast täielikku osutamist kliendi nõusolekul (art 16 punkt a)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.field.mode_digital">
+        <source>Digital content not on a tangible medium, excluded once delivered with the customer's consent (Art. 16(m))</source>
+        <target>Digitaalne sisu, mis ei ole füüsilisel andmekandjal, välistatud pärast üleandmist kliendi nõusolekul (art 16 punkt m)</target>
+      </trans-unit>
+
+      <!-- Zakładka ekranu (WithdrawalController::tabs). -->
+      <trans-unit id="quince.withdrawal.tab.settings">
+        <source>Settings</source>
+        <target>Seaded</target>
+      </trans-unit>
+
+      <!-- Nazwa zakładki modułu w menu panelu (wording zakładki AdminQuinceWithdrawal). -->
+      <trans-unit id="quince.withdrawal.tab.name">
+        <source>Withdrawal</source>
+        <target>Lepingust taganemine</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

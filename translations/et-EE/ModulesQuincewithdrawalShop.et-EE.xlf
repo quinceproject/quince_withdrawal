@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="et-EE" datatype="plaintext" original="ModulesQuincewithdrawalShop">
+    <body>
+
+      <trans-unit id="quince.withdrawal.shop.submitted-msg">
+        <source>Your withdrawal request has been submitted.</source>
+        <target>Teie taganemisavaldus on esitatud.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.form-rejected">
+        <source>We could not accept this form. Please reload the page and try again.</source>
+        <target>Me ei saanud seda vormi vastu võtta. Palun laadige leht uuesti ja proovige uuesti.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.not-eligible">
+        <source>The right of withdrawal no longer applies to this order.</source>
+        <target>Selle tellimuse puhul taganemisõigus enam ei kehti.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.withdrawals">
+        <source>Withdrawals</source>
+        <target>Taganemised</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.mail-subject">
+        <source>Withdrawal statement received</source>
+        <target>Taganemisavaldus kätte saadud</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.statement">
+        <source>Statement</source>
+        <target>Avaldus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-submitted">
+        <source>Submitted, waiting for the shop to confirm</source>
+        <target>Esitatud, ootab poe kinnitust</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-acknowledged">
+        <source>Confirmed by the shop</source>
+        <target>Pood kinnitas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-accepted">
+        <source>Accepted, refund pending</source>
+        <target>Aktsepteeritud, raha tagastamine ootel</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.status-rejected">
+        <source>Rejected</source>
+        <target>Tagasi lükatud</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.empty">
+        <source>You have no withdrawal statements.</source>
+        <target>Teil pole taganemisavaldusi.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.right">
+        <source>Right of withdrawal</source>
+        <target>Taganemisõigus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.reason">
+        <source>Reason (optional)</source>
+        <target>Põhjus (valikuline)</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.reason-placeholder">
+        <source>You do not have to give one.</source>
+        <target>Te ei pea seda esitama.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.hint">
+        <source>You can withdraw from this order within %days% days, with no reason required. We will acknowledge receipt by e-mail, with a copy attached as a PDF.</source>
+        <target>Võite sellest tellimusest taganeda %days% päeva jooksul ilma põhjust esitamata. Kinnitame kättesaamist e-postiga ja lisame koopia PDF-failina.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.submit">
+        <source>Withdraw from this order</source>
+        <target>Taganege sellest tellimusest</target>
+      </trans-unit>
+
+      <!-- Zgoda przy usłudze albo treści cyfrowej w zamówieniu (quince_withdrawal.php, checkbox w kasie). -->
+      <trans-unit id="quince.withdrawal.shop.consent-immediate">
+        <source>I agree that performance of the service, or delivery of the digital content in this order, starts immediately, and I acknowledge that I lose my right of withdrawal once it has been fully performed or delivered.</source>
+        <target>Nõustun, et selle tellimuse teenuse osutamine või digitaalse sisu üleandmine algab kohe, ning olen teadlik, et pärast teenuse täielikku osutamist või digitaalse sisu täielikku üleandmist kaotan taganemisõiguse.</target>
+      </trans-unit>
+
+      <!-- PDF z potwierdzeniem otrzymania oświadczenia, wysyłany klientowi (src/Service/PdfGenerator.php). -->
+      <trans-unit id="quince.withdrawal.shop.pdf-title">
+        <source>Acknowledgement of withdrawal</source>
+        <target>Lepingust taganemise avalduse kättesaamise kinnitus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-reference">
+        <source>Reference</source>
+        <target>Avalduse number</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-submitted">
+        <source>Submitted</source>
+        <target>Esitamise kuupäev</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-order">
+        <source>Order</source>
+        <target>Tellimus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-customer">
+        <source>Customer</source>
+        <target>Klient</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-intro">
+        <source>We confirm receipt of your statement of withdrawal from the contract for order %order%, submitted on %date%.</source>
+        <target>Kinnitame, et oleme kätte saanud Teie avalduse tellimusega %order% sõlmitud lepingust taganemise kohta, mis esitati %date%.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-reason">
+        <source>Reason given</source>
+        <target>Esitatud põhjus</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-next">
+        <source>What happens next</source>
+        <target>Mis edasi saab</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-legal">
+        <source>No reason is required for withdrawal. The shop will confirm acceptance separately. If the order contains goods, please return them without undue delay. Any amount already paid will be refunded once the shop has received the goods back, or proof that they have been sent, whichever is earlier.</source>
+        <target>Lepingust taganemiseks ei pea põhjust esitama. Pood kinnitab taganemise vastuvõtmist eraldi. Kui tellimus sisaldab kaupu, palume need tagastada põhjendamatu viivituseta. Juba makstud summa tagastatakse pärast seda, kui pood on kaubad tagasi saanud või kui on esitatud tõend nende tagasisaatmise kohta, olenevalt sellest, kumb toimub varem.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

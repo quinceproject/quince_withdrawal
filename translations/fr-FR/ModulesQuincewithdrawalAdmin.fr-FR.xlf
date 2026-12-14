@@ -435,6 +435,18 @@
         <target>Contenu numérique non fourni sur un support matériel, exclu une fois livré avec l'accord du client (art. 16, point m)</target>
       </trans-unit>
 
+      <!-- Zakładka ekranu (WithdrawalController::tabs). -->
+      <trans-unit id="quince.withdrawal.tab.settings">
+        <source>Settings</source>
+        <target>Paramètres</target>
+      </trans-unit>
+
+      <!-- Nazwa zakładki modułu w menu panelu (wording zakładki AdminQuinceWithdrawal). -->
+      <trans-unit id="quince.withdrawal.tab.name">
+        <source>Withdrawal</source>
+        <target>Rétractation</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

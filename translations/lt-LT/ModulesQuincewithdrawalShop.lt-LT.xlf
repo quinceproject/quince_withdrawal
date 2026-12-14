@@ -72,6 +72,50 @@
         <target>Atsisakyti šio užsakymo sutarties</target>
       </trans-unit>
 
+      <!-- Zgoda przy usłudze albo treści cyfrowej w zamówieniu (quince_withdrawal.php, checkbox w kasie). -->
+      <trans-unit id="quince.withdrawal.shop.consent-immediate">
+        <source>I agree that performance of the service, or delivery of the digital content in this order, starts immediately, and I acknowledge that I lose my right of withdrawal once it has been fully performed or delivered.</source>
+        <target>Sutinku, kad paslaugos teikimas arba skaitmeninio turinio pateikimas pagal šį užsakymą būtų pradėtas nedelsiant, ir patvirtinu, kad žinau, jog visiškai suteikus paslaugą arba pateikus turinį prarasiu teisę atsisakyti sutarties.</target>
+      </trans-unit>
+
+      <!-- PDF z potwierdzeniem otrzymania oświadczenia, wysyłany klientowi (src/Service/PdfGenerator.php). -->
+      <trans-unit id="quince.withdrawal.shop.pdf-title">
+        <source>Acknowledgement of withdrawal</source>
+        <target>Pranešimo apie sutarties atsisakymą gavimo patvirtinimas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-reference">
+        <source>Reference</source>
+        <target>Pranešimo numeris</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-submitted">
+        <source>Submitted</source>
+        <target>Pateikimo data</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-order">
+        <source>Order</source>
+        <target>Užsakymas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-customer">
+        <source>Customer</source>
+        <target>Klientas</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-intro">
+        <source>We confirm receipt of your statement of withdrawal from the contract for order %order%, submitted on %date%.</source>
+        <target>Patvirtiname, kad gavome Jūsų %date% pateiktą pranešimą apie sutarties, sudarytos pagal užsakymą %order%, atsisakymą.</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-reason">
+        <source>Reason given</source>
+        <target>Nurodyta priežastis</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-next">
+        <source>What happens next</source>
+        <target>Kas toliau</target>
+      </trans-unit>
+      <trans-unit id="quince.withdrawal.shop.pdf-legal">
+        <source>No reason is required for withdrawal. The shop will confirm acceptance separately. If the order contains goods, please return them without undue delay. Any amount already paid will be refunded once the shop has received the goods back, or proof that they have been sent, whichever is earlier.</source>
+        <target>Atsisakant sutarties priežasties nurodyti nereikia. Parduotuvė atskirai patvirtins atsisakymo priėmimą. Jei užsakyme yra prekių, prašome jas grąžinti nepagrįstai nedelsiant. Sumokėta suma bus grąžinta, kai parduotuvė atgaus prekes arba gaus įrodymą, kad jos išsiųstos, atsižvelgiant į tai, kas įvyks anksčiau.</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>
